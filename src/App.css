@@ -1,0 +1,72 @@
+/* Full-page app container */
+.app-container {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #FFFCF6;
+  position: relative;
+}
+
+/* React Flow overrides */
+.react-flow__node {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+}
+
+.react-flow__controls {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.react-flow__controls-button {
+  background: #FFFFFF;
+  border: none;
+  border-bottom: 1px solid #DCCDBF;
+}
+
+.react-flow__controls-button:hover {
+  background: #FEF3C7;
+}
+
+.react-flow__controls-button svg {
+  fill: #2C1A14;
+}
+
+/* Custom node animations */
+.cf-node {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+}
+
+.cf-node--selected {
+  animation: pulse-selected 2s infinite;
+}
+
+.cf-node--highlighted {
+  animation: pulse-highlighted 1.5s infinite;
+}
+
+@keyframes pulse-selected {
+  0%, 100% {
+    box-shadow: 0 0 0 2px rgba(232, 94, 46, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(232, 94, 46, 0.2);
+  }
+}
+
+@keyframes pulse-highlighted {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(245, 158, 11, 0.4), 0 4px 12px rgba(0,0,0,0.1);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(245, 158, 11, 0.6), 0 4px 12px rgba(0,0,0,0.1);
+  }
+}
+
+/* Edge styling */
+.react-flow__edge-path {
+  stroke-linecap: round;
+}
+
+/* Background pattern */
+.react-flow__background {
+  background-color: #FFFCF6;
+}
